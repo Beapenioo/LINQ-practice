@@ -27,3 +27,23 @@ foreach (int n in ciftSayilarinKaresi)
 {
     Console.WriteLine(n);
 }
+
+List<int> tersSirali = sayilar.OrderByDescending(n => n).ToList();
+
+foreach (int n in tersSirali)
+{
+    Console.WriteLine(n);
+}
+
+bool boolOndanBuyuk = sayilar.Any(n => n > 10);
+Console.WriteLine(boolOndanBuyuk);
+
+int toplam = sayilar.Sum();
+Console.WriteLine(toplam);
+
+int enBuyuk = sayilar.Max();
+Console.WriteLine(enBuyuk);
+
+int ilkYuzdenBuyuk = sayilar.FirstOrDefault(n => n > 100);
+Console.WriteLine(ilkYuzdenBuyuk);
+
