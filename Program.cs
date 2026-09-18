@@ -47,3 +47,28 @@ Console.WriteLine(enBuyuk);
 int ilkYuzdenBuyuk = sayilar.FirstOrDefault(n => n > 100);
 Console.WriteLine(ilkYuzdenBuyuk);
 
+List<int> tekrarli = new List<int> { 1, 2, 2, 3, 3, 3, 4 };
+List<int> benzersiz = tekrarli.Distinct().ToList();
+
+foreach (int n in benzersiz)
+{
+    Console.WriteLine(n);
+}
+
+List<int> ortadanSayilar = sayilar.Skip(2).Take(3).ToList();
+
+foreach (int n in ortadanSayilar)
+{
+    Console.WriteLine(n);
+}
+
+var gruplar = sayilar.GroupBy(n => n % 2 == 0 ? "Cift" : "Tek");
+foreach (var grup in gruplar)
+{
+    Console.WriteLine(grup.Key);
+
+    foreach (int n in grup)
+    {
+        Console.WriteLine(" " + n);
+    }
+}
