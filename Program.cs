@@ -2,14 +2,28 @@
 
 List<int> ciftSayilar = sayilar.Where(n => n % 2 == 0).ToList();
 
-foreach(int n in ciftSayilar)
+foreach (int n in ciftSayilar)
 {
     Console.WriteLine(n);
 }
 
 List<int> yirmidenBuyuk = sayilar.Where(n => n > 20).ToList();
 
-foreach(int n in yirmidenBuyuk)
+foreach (int n in yirmidenBuyuk)
+{
+    Console.WriteLine(n);
+}
+
+List<int> kup = sayilar.Select(n => n * n * n).ToList();
+
+foreach (int n in kup)
+{
+    Console.WriteLine(n);
+}
+
+List<int> ciftSayilarinKaresi = sayilar.Where(n => n % 2 == 0).Select(n => n * n).ToList();
+
+foreach (int n in ciftSayilarinKaresi)
 {
     Console.WriteLine(n);
 }
